@@ -46,3 +46,4 @@ Welcome to the JavaGame wiki!
 - No commanders or special abilities
 - No buildings
 - No fuel or munitions - anyway?
+- No documentation needed - anyway, a **little** bit
